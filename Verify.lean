@@ -1,0 +1,14 @@
+module
+public import Atlas
+public import AtlasFullSupportChamber
+@[expose] public section
+#print axioms AtlasK4SeedCalibration.count12
+#print axioms AtlasK4SeedCalibration.physical_regular
+#print axioms AtlasK4SeedCalibration.generic_complex_twelve_rank_six
+#print axioms AtlasCovarianceLoadings.covariance_twelve_loading_classes
+#print axioms AtlasAnchoredCovarianceFullSupport.covariance_exact_768_full_support
+#print axioms AtlasK4FixedPencil.actual_complex_classification
+#print axioms AtlasK4SeedCalibration.local_complex_count_twelve
+#print axioms AtlasK4RealChamber.eventually_all_twelve_psd
+#print axioms AtlasK4RealChamber.open_covariance_exactly_twelve
+#print axioms AtlasK4SeedCalibration.regular_rank_six_fiber_bound

@@ -1,0 +1,152 @@
+module
+
+public import AtlasK4EvenProjection0
+public import AtlasK4EvenProjection1
+public import AtlasK4EvenProjection2
+public import AtlasK4EvenProjection3
+
+@[expose] public section
+
+namespace AtlasK4EvenMinor
+open Matrix Finset AtlasPackedDot
+open scoped Matrix
+
+theorem projection_exact : ∀ i : Fin n, ∀ j : Fin n, digit radix (cn j) (n-1-i.val) = entry literalCoeffs[(source i).val]! (row i).2.2 orbitTable[j.val]! := by
+  intro i
+  fin_cases i
+  · exact projected_0
+  · exact projected_1
+  · exact projected_2
+  · exact projected_3
+  · exact projected_4
+  · exact projected_5
+  · exact projected_6
+  · exact projected_7
+  · exact projected_8
+  · exact projected_9
+  · exact projected_10
+  · exact projected_11
+  · exact projected_12
+  · exact projected_13
+  · exact projected_14
+  · exact projected_15
+  · exact projected_16
+  · exact projected_17
+  · exact projected_18
+  · exact projected_19
+  · exact projected_20
+  · exact projected_21
+  · exact projected_22
+  · exact projected_23
+  · exact projected_24
+  · exact projected_25
+  · exact projected_26
+  · exact projected_27
+  · exact projected_28
+  · exact projected_29
+  · exact projected_30
+  · exact projected_31
+  · exact projected_32
+  · exact projected_33
+  · exact projected_34
+  · exact projected_35
+  · exact projected_36
+  · exact projected_37
+  · exact projected_38
+  · exact projected_39
+  · exact projected_40
+  · exact projected_41
+  · exact projected_42
+  · exact projected_43
+  · exact projected_44
+  · exact projected_45
+  · exact projected_46
+  · exact projected_47
+  · exact projected_48
+  · exact projected_49
+  · exact projected_50
+  · exact projected_51
+  · exact projected_52
+  · exact projected_53
+  · exact projected_54
+  · exact projected_55
+  · exact projected_56
+  · exact projected_57
+  · exact projected_58
+  · exact projected_59
+  · exact projected_60
+  · exact projected_61
+  · exact projected_62
+  · exact projected_63
+  · exact projected_64
+  · exact projected_65
+  · exact projected_66
+  · exact projected_67
+  · exact projected_68
+  · exact projected_69
+  · exact projected_70
+  · exact projected_71
+  · exact projected_72
+  · exact projected_73
+  · exact projected_74
+  · exact projected_75
+  · exact projected_76
+  · exact projected_77
+  · exact projected_78
+  · exact projected_79
+  · exact projected_80
+  · exact projected_81
+  · exact projected_82
+  · exact projected_83
+  · exact projected_84
+  · exact projected_85
+  · exact projected_86
+  · exact projected_87
+  · exact projected_88
+  · exact projected_89
+  · exact projected_90
+  · exact projected_91
+  · exact projected_92
+  · exact projected_93
+  · exact projected_94
+  · exact projected_95
+  · exact projected_96
+  · exact projected_97
+  · exact projected_98
+  · exact projected_99
+  · exact projected_100
+  · exact projected_101
+  · exact projected_102
+  · exact projected_103
+  · exact projected_104
+  · exact projected_105
+  · exact projected_106
+  · exact projected_107
+  · exact projected_108
+  · exact projected_109
+  · exact projected_110
+  · exact projected_111
+  · exact projected_112
+  · exact projected_113
+  · exact projected_114
+  · exact projected_115
+  · exact projected_116
+  · exact projected_117
+  · exact projected_118
+  · exact projected_119
+  · exact projected_120
+  · exact projected_121
+  · exact projected_122
+  · exact projected_123
+  · exact projected_124
+  · exact projected_125
+  · exact projected_126
+  · exact projected_127
+  · exact projected_128
+  · exact projected_129
+  · exact projected_130
+  · exact projected_131
+
+
+
+end AtlasK4EvenMinor

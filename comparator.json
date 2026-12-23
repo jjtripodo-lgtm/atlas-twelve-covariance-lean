@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AtlasK4SeedCalibration.count12",
+    "AtlasK4SeedCalibration.physical_regular",
+    "AtlasK4SeedCalibration.generic_complex_twelve_rank_six",
+    "AtlasCovarianceLoadings.covariance_twelve_loading_classes",
+    "AtlasAnchoredCovarianceFullSupport.covariance_exact_768_full_support"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

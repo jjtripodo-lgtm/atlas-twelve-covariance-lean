@@ -1,0 +1,163 @@
+version: v0.4
+project:
+  name: 'One covariance matrix, twelve six-factor explanations: exact nonidentifiability
+    at the Ledermann bound'
+  description: We prove that the explicit rational order-ten off-diagonal fixture
+    has exactly twelve complex affine diagonal completions of rank at most six, and
+    every completion has rank six and an invertible normal-coordinate matrix at a
+    six-dimensional pivot. A nonempty Zariski-open set of complex off-diagonal data
+    has exactly twelve distinct rank-six completions. There is also an open real region
+    of positive-definite observed covariance matrices with exactly twelve admissible
+    six-factor Gram-diagonal loading classes, positive diagonal uniqueness residuals,
+    and full-rank loadings; equivalent loadings differ by a real orthogonal change
+    of coordinates. In an open region around the explicit covariance centre, a fixed
+    triangular anchor pattern with nonzero permitted entries has exactly 768 signed
+    loading matrices, counting 64 independent column-sign choices per Gram component.
+    This does not count unconstrained signed or rotated loadings, or bound singular
+    exceptional fibres.
+  authors:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  responsible_maintainers:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.ST
+  - math.AG
+  msc2020:
+  - 62H25
+  - 14M12
+  - 15A83
+sources:
+- title: 'One covariance matrix, twelve six-factor explanations: exact nonidentifiability
+    at the Ledermann bound'
+  authors:
+  - John Tripodo
+  type: paper
+  relationship: formalizes
+  note: Companion manuscript, December 2026; exact affine count, regularity, generic
+    count, open covariance chamber and anchored signed count.
+- title: Generic global identification in factor analysis
+  id: https://doi.org/10.1016/S0024-3795(96)00363-1
+  authors:
+  - P. A. Bekker
+  - J. M. F. ten Berge
+  type: paper
+  relationship: background
+  note: Earlier nonuniqueness and numerical ambiguity at the critical equality case
+    are acknowledged; no priority claim for the number twelve itself.
+- title: 'Identifiability of factor analysis: some results and open problems'
+  id: https://doi.org/10.1016/0024-3795(85)90038-2
+  authors:
+  - A. Shapiro
+  relationship: background
+  note: Classical kernel-coordinate regularity and local continuation of factor-analysis
+    solutions.
+- title: Matching criterion for identifiability in sparse factor analysis
+  id: https://doi.org/10.1017/psy.2026.10079
+  authors:
+  - N. Sturma
+  - M. Kranzlmueller
+  - I. Portakal
+  - M. Drton
+  relationship: background
+  note: Full-ZUTA sign-identifiability context and Ledermann-equality case.
+related_formalizations: []
+status:
+  scope: 'Five endpoints: literal affine count and regularity, generic complex count,
+    open real covariance loading classes, and anchored full-support signed loadings.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: AtlasK4SeedCalibration.count12
+    file: AtlasK4SeedCalibration.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: AtlasK4SeedCalibration.physical_regular
+    file: AtlasK4SeedCalibration.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: AtlasK4SeedCalibration.generic_complex_twelve_rank_six
+    file: AtlasK4SeedCalibration.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: AtlasCovarianceLoadings.covariance_twelve_loading_classes
+    file: AtlasCovarianceLoadings.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: AtlasAnchoredCovarianceFullSupport.covariance_exact_768_full_support
+    file: AtlasFullSupportChamber.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: AI-assisted research and Lean formalization
+    tool_setup: Lean 4.36.0 with pinned Mathlib.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: managed cloud workspace
+  notes: AI systems were used in mathematical research, proofs, formalization, and
+    text under human direction.
+fidelity:
+  divergences: Comparator endpoints are exact point counts, regularity and open-chamber
+    statements; no claim about scheme-theoretic length or singular exceptional fibres.
+    Projective exhaustion and regular-point cap are supplementary kernel statements.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: Private candidate. Independent AI mathematical and source review; no human
+    proof review is claimed. Protected default-kernel Comparator accepted all five
+    endpoints on the repaired archive. Independent-kernel and registry verification
+    and owner publication authorization remain pending.
+alignment:
+  namespace: AtlasK4SeedCalibration, AtlasCovarianceLoadings, AtlasAnchoredCovarianceFullSupport
+  statements:
+  - source: Literal affine count
+    lean: AtlasK4SeedCalibration.count12
+    module: Solution
+    status: proved
+  - source: Literal regularity
+    lean: AtlasK4SeedCalibration.physical_regular
+    module: Solution
+    status: proved
+  - source: Generic complex count
+    lean: AtlasK4SeedCalibration.generic_complex_twelve_rank_six
+    module: Solution
+    status: proved
+  - source: Open covariance region, loading equivalence
+    lean: AtlasCovarianceLoadings.covariance_twelve_loading_classes
+    module: Solution
+    status: proved
+  - source: Anchored full-support signed count
+    lean: AtlasAnchoredCovarianceFullSupport.covariance_exact_768_full_support
+    module: Solution
+    status: proved
