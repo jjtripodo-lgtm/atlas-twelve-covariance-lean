@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.06710",
+      "version": 1,
+      "scope": "Selected parts of the exact twelve-completion theorem. Counts refer to distinct points. The mapped fixture results alone do not assert projective exhaustion. The open real chamber differs from the generic complex statement.",
+      "results": [
+        {
+          "label": "Theorem 1, part 1 (count)",
+          "declaration": "AtlasK4SeedCalibration.count12",
+          "source_path": "AtlasK4SeedCalibration.lean",
+          "source_line": 74,
+          "note": "The literal complex affine fiber has twelve points."
+        },
+        {
+          "label": "Theorem 1, part 1 (regularity)",
+          "declaration": "AtlasK4SeedCalibration.physical_regular",
+          "source_path": "AtlasK4SeedCalibration.lean",
+          "source_line": 78,
+          "note": "Rank six, an invertible six-pivot and invertible normal coordinates at the fixture completions."
+        },
+        {
+          "label": "Theorem 1, part 2",
+          "declaration": "AtlasK4SeedCalibration.generic_complex_twelve_rank_six",
+          "source_path": "AtlasK4SeedCalibration.lean",
+          "source_line": 110,
+          "note": "Twelve distinct rank-six completions on a nonempty complex Zariski-open set."
+        },
+        {
+          "label": "Theorem 1, part 3",
+          "declaration": "AtlasCovarianceLoadings.covariance_twelve_loading_classes",
+          "source_path": "AtlasCovarianceLoadings.lean",
+          "source_line": 35,
+          "note": "Twelve admissible Gram classes on an open positive-definite covariance region, with loadings identified up to orthogonal transformations."
+        },
+        {
+          "label": "Theorem 1, part 4 (signed count)",
+          "declaration": "AtlasAnchoredCovarianceFullSupport.covariance_exact_768_full_support",
+          "source_path": "AtlasFullSupportChamber.lean",
+          "source_line": 200,
+          "note": "Exactly 768 full-support anchored loadings on an open neighborhood, before positive-diagonal sign selection."
+        }
+      ]
+    }
+  ]
+}
