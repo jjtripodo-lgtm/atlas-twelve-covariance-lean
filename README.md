@@ -1,6 +1,10 @@
 # Twelve rank-six covariance completions
 
-John Tripodo. Private release candidate; no public registration yet.
+John Tripodo
+
+[Paper on Hexagon](https://hexagonmath.org/2612.06710v1) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000144&version=1) · [Registered source](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/tree/9fd017d12158b8cde7e32b0ce9bf34a89ced7c03)
+
+Palomar registered 5 Lean declarations at commit `9fd017d12158`. See [comparator.json](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9fd017d12158b8cde7e32b0ce9bf34a89ced7c03/comparator.json) for the exact theorem names.
 
 Consider a symmetric order-ten matrix with 45 off-diagonal entries fixed. Its unknown diagonal is constrained by rank at most six. These results establish an exact twelve-point rational fixture, the generic complex count, and a nonempty open real region of positive-definite observed covariance matrices with twelve admissible rank-six PSD Gram components, all strict positive diagonal uniqueness residuals. Under one fixed full-support triangular anchor pattern there are precisely 768 signed loading matrices (64 column signs per Gram component).
 
@@ -24,4 +28,4 @@ These supplementary statements are not additional Comparator endpoints. No asser
 
 ## Build
 
-Lean 4.36.0 and Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. From package root retrieve pinned dependencies and binary cache, then run `lake --wfail build`. The solution uses only standard axioms. Build receipts must report the exact frozen source. The protected official default-kernel Comparator passed on the repaired archive, on all five advertised endpoints. Independent registry verification remains separate; the challenge's theorem placeholders are intentional and are absent from the solution.
+Lean 4.36.0 and Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. From package root retrieve pinned dependencies and binary cache, then run `lake --wfail build`. The solution uses only standard axioms. Build receipts must report the exact frozen source. The protected official default-kernel Comparator passed on the repaired archive, on all five advertised endpoints. The challenge's theorem placeholders are intentional and are absent from the solution.
